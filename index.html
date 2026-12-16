@@ -1,0 +1,1483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes"
+    />
+    <title>SINPAGE · futuristic eCommerce</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+      <a href="#" class="brand" aria-label="SINPAGE homepage">
+        SIN<span>PAGE</span>
+      </a>
+
+      <div class="search-container">
+        <div class="search-wrapper">
+          <svg
+            class="search-icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            class="search-input"
+            id="searchInput"
+            placeholder="Search products..."
+            aria-label="Search products"
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="actions">
+        <button
+          class="icon-btn interactive"
+          data-tooltip="Profile"
+          aria-label="Profile"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+
+        <button
+          class="icon-btn interactive"
+          data-tooltip="Login"
+          aria-label="Login"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+            <polyline points="10 17 15 12 10 7"></polyline>
+            <line x1="15" y1="12" x2="3" y2="12"></line>
+          </svg>
+        </button>
+
+        <button
+          class="menu-toggle interactive"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+          >
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile search row -->
+    <div class="mobile-search-row">
+      <div class="search-wrapper">
+        <svg
+          class="search-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          class="search-input"
+          id="mobileSearchInput"
+          placeholder="Search products..."
+          aria-label="Search products"
+          autocomplete="off"
+        />
+      </div>
+    </div>
+
+    <!-- Mobile menu drawer + overlay -->
+    <div class="menu-overlay" id="menuOverlay"></div>
+    <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <div class="mobile-menu-header">
+        <span class="brand" style="font-size: 1.7rem"
+          >SIN<span>PAGE</span></span
+        >
+        <button
+          class="close-menu interactive"
+          id="closeMenu"
+          aria-label="Close menu"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="search-wrapper">
+        <svg
+          class="search-icon"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="search"
+          class="search-input"
+          id="menuSearchInput"
+          placeholder="Search products..."
+          aria-label="Search products"
+        />
+      </div>
+
+      <nav class="mobile-nav-links">
+        <a href="#" class="interactive">Shop</a>
+        <a href="#" class="interactive">Collections</a>
+        <a href="#" class="interactive">New Arrivals</a>
+        <a href="#" class="interactive">Support</a>
+      </nav>
+
+      <div class="mobile-actions">
+        <button class="icon-btn interactive" aria-label="Profile">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </button>
+        <button class="icon-btn interactive" aria-label="Login">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path>
+            <polyline points="10 17 15 12 10 7"></polyline>
+            <line x1="15" y1="12" x2="3" y2="12"></line>
+          </svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ===== HERO SECTION ===== -->
+    <main>
+      <section class="hero" id="hero">
+        <!-- Mouse-following circle (hero only) -->
+        <div class="hero-cursor" id="heroCursor" aria-hidden="true"></div>
+
+        <!-- Background layers -->
+        <div class="hero-bg">
+          <div class="hero-bg-glow" id="heroBgGlow"></div>
+          <div class="hero-bg-grid"></div>
+          <div class="hero-bg-noise"></div>
+          <div class="hero-particles" id="heroParticles"></div>
+        </div>
+
+        <div class="hero-container">
+          <!-- LEFT: Content -->
+          <section class="hero-content">
+            <span class="hero-label fade-slide" style="--delay: 0.1s"
+              >NEW COLLECTION 2026</span
+            >
+
+            <h1 class="hero-heading">
+              <span class="heading-line">
+                <span class="word fade-slide" style="--delay: 0.25s"
+                  >DEFINE</span
+                >
+                <span class="word fade-slide" style="--delay: 0.35s">YOUR</span>
+                <span class="word accent fade-slide" style="--delay: 0.45s"
+                  >STYLE.</span
+                >
+              </span>
+              <span class="heading-line">
+                <span class="word fade-slide" style="--delay: 0.55s">OWN</span>
+                <span class="word fade-slide" style="--delay: 0.65s">YOUR</span>
+                <span class="word accent fade-slide" style="--delay: 0.75s"
+                  >FUTURE.</span
+                >
+              </span>
+            </h1>
+
+            <p class="hero-desc fade-slide" style="--delay: 0.9s">
+              Discover the next generation of style. Explore premium products
+              designed for those who dare to stand out.
+            </p>
+
+            <div class="hero-cta-group fade-slide" style="--delay: 1.05s">
+              <button
+                class="btn btn-primary magnetic interactive"
+                id="exploreBtn"
+              >
+                <span>EXPLORE COLLECTION</span>
+                <svg
+                  class="btn-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+
+              <button
+                class="btn btn-outline magnetic interactive"
+                id="discoverBtn"
+              >
+                <span>DISCOVER MORE</span>
+                <svg
+                  class="btn-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <div
+              class="scroll-indicator fade-slide"
+              style="--delay: 1.2s"
+              aria-hidden="true"
+            >
+              <span>SCROLL</span>
+              <div class="scroll-line">
+                <div class="scroll-dot"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- RIGHT: Product Showcase -->
+          <section class="hero-visual">
+            <div class="product-stage" id="productStage">
+              <div class="product-glow"></div>
+              <div class="product-glow-2"></div>
+
+              <div class="product-ring ring-1"></div>
+              <div class="product-ring ring-2"></div>
+
+              <div class="product-tilt" id="productTilt">
+                <img
+                  class="product-image"
+                  src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=80"
+                  alt="Premium futuristic sneaker in neon lighting"
+                  loading="eager"
+                  draggable="false"
+                />
+              </div>
+
+              <div class="float-card card-1" style="--float-delay: 0s">
+                <span class="card-dot"></span>
+                <span>PREMIUM QUALITY</span>
+              </div>
+              <div class="float-card card-2" style="--float-delay: 1.2s">
+                <span class="card-dot"></span>
+                <span>NEW ARRIVAL</span>
+              </div>
+              <div class="float-card card-3" style="--float-delay: 2.4s">
+                <span class="card-dot"></span>
+                <span>LIMITED EDITION</span>
+              </div>
+
+              <div class="product-particles" id="productParticles"></div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ===== PRODUCT SHOWCASE CAROUSEL SECTION ===== -->
+      <section
+        class="product-carousel-section"
+        id="productCarouselSection"
+        aria-labelledby="productCarouselHeading"
+      >
+        <div class="product-carousel-container">
+          <!-- Section Header -->
+          <header class="product-carousel-header product-carousel-reveal">
+            <span class="product-carousel-eyebrow"
+              >DISCOVER OUR COLLECTION</span
+            >
+            <h2 class="product-carousel-heading" id="productCarouselHeading">
+              PRODUCTS THAT <span>DEFINE YOU.</span>
+            </h2>
+            <p class="product-carousel-desc">
+              Explore our curated selection of premium products, designed to
+              elevate your everyday experience.
+            </p>
+            <a href="#" class="product-carousel-viewall">
+              <span>VIEW ALL PRODUCTS</span>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </header>
+
+          <!-- Carousel Wrapper -->
+          <div
+            class="product-carousel-wrapper product-carousel-reveal"
+            style="--reveal-delay: 0.15s"
+          >
+            <!-- Prev Button -->
+            <button
+              class="product-carousel-nav product-carousel-prev"
+              id="productCarouselPrev"
+              aria-label="Previous products"
+              type="button"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <!-- Viewport -->
+            <div class="product-carousel-viewport" id="productCarouselViewport">
+              <div
+                class="product-carousel-track"
+                id="productCarouselTrack"
+                role="list"
+              >
+                <!-- Cards injected by JS -->
+              </div>
+            </div>
+
+            <!-- Next Button -->
+            <button
+              class="product-carousel-nav product-carousel-next"
+              id="productCarouselNext"
+              aria-label="Next products"
+              type="button"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Progress Indicator -->
+          <div
+            class="product-carousel-progress product-carousel-reveal"
+            style="--reveal-delay: 0.3s"
+          >
+            <div
+              class="product-carousel-progress-track"
+              id="productCarouselProgressTrack"
+              role="tablist"
+              aria-label="Carousel slides"
+            >
+              <!-- Progress segments injected by JS -->
+            </div>
+            <div class="product-carousel-counter" aria-live="polite">
+              <span class="product-carousel-current" id="productCarouselCurrent"
+                >01</span
+              >
+              <span class="product-carousel-divider">/</span>
+              <span class="product-carousel-total" id="productCarouselTotal"
+                >06</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== SHOP / PRODUCT LISTING SECTION ===== -->
+      <section
+        class="shop-section"
+        id="shopSection"
+        aria-labelledby="shopHeading"
+      >
+        <div class="shop-container">
+          <!-- Header -->
+          <header class="shop-header shop-reveal">
+            <nav class="shop-breadcrumb" aria-label="Breadcrumb">
+              <a href="#">Home</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Shop</span>
+            </nav>
+
+            <div class="shop-header-main">
+              <div class="shop-header-text">
+                <span class="shop-eyebrow">EXPLORE SINPAGE</span>
+                <h2 class="shop-heading" id="shopHeading">
+                  FIND YOUR <span>PERFECT STYLE.</span>
+                </h2>
+                <p class="shop-desc">
+                  Explore our exclusive collection of carefully selected premium
+                  products.
+                </p>
+              </div>
+              <div class="shop-header-meta">
+                <span class="shop-total" id="shopTotalCount">0</span>
+                <span class="shop-total-label">PRODUCTS</span>
+              </div>
+            </div>
+          </header>
+
+          <!-- Layout: Sidebar + Grid -->
+          <div class="shop-layout shop-reveal" style="--reveal-delay: 0.15s">
+            <!-- ===== FILTER SIDEBAR ===== -->
+            <aside
+              class="shop-sidebar"
+              id="shopSidebar"
+              aria-label="Product filters"
+            >
+              <div class="shop-sidebar-inner">
+                <div class="shop-sidebar-head">
+                  <h3>FILTERS</h3>
+                  <button
+                    class="shop-clear-btn"
+                    id="shopClearFilters"
+                    type="button"
+                  >
+                    Clear All
+                  </button>
+                </div>
+
+                <!-- Categories -->
+                <div class="shop-filter-group">
+                  <h4 class="shop-filter-title">Categories</h4>
+                  <ul class="shop-filter-list" id="shopCategoryList">
+                    <!-- injected by JS -->
+                  </ul>
+                </div>
+
+                <!-- Price Range -->
+                <div class="shop-filter-group">
+                  <h4 class="shop-filter-title">Price Range</h4>
+                  <div class="shop-price-range">
+                    <div class="shop-price-values">
+                      <span id="shopPriceMinLabel">$0</span>
+                      <span class="shop-price-sep">—</span>
+                      <span id="shopPriceMaxLabel">$500</span>
+                    </div>
+                    <div class="shop-range-slider">
+                      <input
+                        type="range"
+                        id="shopPriceMin"
+                        min="0"
+                        max="500"
+                        value="0"
+                        step="10"
+                        aria-label="Minimum price"
+                      />
+                      <input
+                        type="range"
+                        id="shopPriceMax"
+                        min="0"
+                        max="500"
+                        value="500"
+                        step="10"
+                        aria-label="Maximum price"
+                      />
+                      <div class="shop-range-track">
+                        <div class="shop-range-fill" id="shopRangeFill"></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Brand -->
+                <div class="shop-filter-group">
+                  <h4 class="shop-filter-title">Brand</h4>
+                  <ul class="shop-filter-list" id="shopBrandList">
+                    <!-- injected by JS -->
+                  </ul>
+                </div>
+
+                <!-- Rating -->
+                <div class="shop-filter-group">
+                  <h4 class="shop-filter-title">Rating</h4>
+                  <ul class="shop-filter-list" id="shopRatingList">
+                    <!-- injected by JS -->
+                  </ul>
+                </div>
+
+                <!-- Availability -->
+                <div class="shop-filter-group">
+                  <h4 class="shop-filter-title">Availability</h4>
+                  <ul class="shop-filter-list" id="shopAvailabilityList">
+                    <!-- injected by JS -->
+                  </ul>
+                </div>
+              </div>
+            </aside>
+
+            <!-- ===== PRODUCT GRID AREA ===== -->
+            <div class="shop-main">
+              <!-- Toolbar -->
+              <div class="shop-toolbar">
+                <div class="shop-search-box">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <input
+                    type="search"
+                    id="shopSearchInput"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                    autocomplete="off"
+                  />
+                </div>
+
+                <div class="shop-toolbar-right">
+                  <button
+                    class="shop-filter-toggle"
+                    id="shopFilterToggle"
+                    type="button"
+                    aria-label="Open filters"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <line x1="4" y1="6" x2="20" y2="6"></line>
+                      <line x1="7" y1="12" x2="17" y2="12"></line>
+                      <line x1="10" y1="18" x2="14" y2="18"></line>
+                    </svg>
+                    <span>Filters</span>
+                  </button>
+
+                  <div class="shop-sort">
+                    <label for="shopSortSelect" class="sr-only"
+                      >Sort products</label
+                    >
+                    <select id="shopSortSelect" aria-label="Sort products">
+                      <option value="featured">Featured</option>
+                      <option value="newest">Newest</option>
+                      <option value="price-asc">Price: Low to High</option>
+                      <option value="price-desc">Price: High to Low</option>
+                      <option value="rating">Highest Rated</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Active filter chips -->
+              <div
+                class="shop-active-chips"
+                id="shopActiveChips"
+                aria-live="polite"
+              ></div>
+
+              <!-- Product Grid -->
+              <div class="shop-grid" id="shopGrid" role="list"></div>
+
+              <!-- Empty state -->
+              <div class="shop-empty" id="shopEmpty" hidden>
+                <div class="shop-empty-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                </div>
+                <h3>No products found</h3>
+                <p>Try adjusting your filters or search query.</p>
+                <button type="button" id="shopEmptyReset">Reset Filters</button>
+              </div>
+
+              <!-- Load More -->
+              <div class="shop-loadmore-wrap">
+                <button class="shop-loadmore" id="shopLoadMore" type="button">
+                  <span>LOAD MORE PRODUCTS</span>
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <polyline points="6 9 12 15 18 9"></polyline>
+                  </svg>
+                </button>
+                <p class="shop-loadmore-info" id="shopLoadMoreInfo"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile filter overlay -->
+        <div class="shop-drawer-overlay" id="shopDrawerOverlay"></div>
+
+        <!-- ===== QUICK VIEW MODAL ===== -->
+        <div
+          class="shop-modal-overlay"
+          id="shopModalOverlay"
+          aria-hidden="true"
+        >
+          <div
+            class="shop-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="shopModalTitle"
+          >
+            <button
+              class="shop-modal-close"
+              id="shopModalClose"
+              type="button"
+              aria-label="Close quick view"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+            <div class="shop-modal-body" id="shopModalBody">
+              <!-- injected by JS -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Toast -->
+        <div
+          class="shop-toast"
+          id="shopToast"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </section>
+      <!-- ===== CONTACT & FAQ SECTION ===== -->
+      <section
+        class="contact-faq-section"
+        id="contactFaqSection"
+        aria-labelledby="contactFaqHeading"
+      >
+        <div class="contact-faq-container">
+          <!-- Section Header -->
+          <header class="contact-faq-header contact-faq-reveal">
+            <span class="contact-faq-eyebrow">WE'RE HERE TO HELP</span>
+            <h2 class="contact-faq-heading" id="contactFaqHeading">
+              LET'S TALK. <span>WE'RE LISTENING.</span>
+            </h2>
+            <p class="contact-faq-desc">
+              Have a question or need assistance? Get in touch with our team or
+              explore our frequently asked questions.
+            </p>
+          </header>
+
+          <!-- Two-column layout -->
+          <div class="contact-faq-layout">
+            <!-- ===== LEFT: Contact Us ===== -->
+            <div
+              class="contact-faq-col contact-faq-contact contact-faq-reveal"
+              style="--reveal-delay: 0.15s"
+            >
+              <div class="contact-faq-card">
+                <h3 class="contact-faq-col-title">GET IN TOUCH</h3>
+                <p class="contact-faq-col-desc">
+                  We'd love to hear from you. Send us a message and our team
+                  will get back to you.
+                </p>
+
+                <!-- Contact Info -->
+                <ul class="contact-faq-info-list">
+                  <li class="contact-faq-info-item">
+                    <span class="contact-faq-info-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                        ></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                      </svg>
+                    </span>
+                    <div class="contact-faq-info-text">
+                      <span class="contact-faq-info-label">Email</span>
+                      <a
+                        href="mailto:support@sinpage.com"
+                        class="contact-faq-info-value"
+                        >support@sinpage.com</a
+                      >
+                    </div>
+                  </li>
+
+                  <li class="contact-faq-info-item">
+                    <span class="contact-faq-info-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                        ></path>
+                      </svg>
+                    </span>
+                    <div class="contact-faq-info-text">
+                      <span class="contact-faq-info-label">Phone</span>
+                      <a
+                        href="tel:+8801000000000"
+                        class="contact-faq-info-value"
+                        >+880 1XXXXXXXXX</a
+                      >
+                    </div>
+                  </li>
+
+                  <li class="contact-faq-info-item">
+                    <span class="contact-faq-info-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <path
+                          d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                        ></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                      </svg>
+                    </span>
+                    <div class="contact-faq-info-text">
+                      <span class="contact-faq-info-label">Location</span>
+                      <span class="contact-faq-info-value">Bangladesh</span>
+                    </div>
+                  </li>
+
+                  <li class="contact-faq-info-item">
+                    <span class="contact-faq-info-icon" aria-hidden="true">
+                      <svg
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      >
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                      </svg>
+                    </span>
+                    <div class="contact-faq-info-text">
+                      <span class="contact-faq-info-label">Business Hours</span>
+                      <span class="contact-faq-info-value"
+                        >Saturday – Thursday, 10 AM – 8 PM</span
+                      >
+                    </div>
+                  </li>
+                </ul>
+
+                <!-- Contact Form -->
+                <form class="contact-faq-form" id="contactFaqForm" novalidate>
+                  <div class="contact-faq-field">
+                    <label for="cfName" class="contact-faq-label"
+                      >Full Name</label
+                    >
+                    <input
+                      type="text"
+                      id="cfName"
+                      name="name"
+                      class="contact-faq-input"
+                      placeholder="Your full name"
+                      autocomplete="name"
+                      required
+                      aria-describedby="cfNameError"
+                    />
+                    <span
+                      class="contact-faq-error"
+                      id="cfNameError"
+                      role="alert"
+                    ></span>
+                  </div>
+
+                  <div class="contact-faq-field">
+                    <label for="cfEmail" class="contact-faq-label"
+                      >Email Address</label
+                    >
+                    <input
+                      type="email"
+                      id="cfEmail"
+                      name="email"
+                      class="contact-faq-input"
+                      placeholder="you@example.com"
+                      autocomplete="email"
+                      required
+                      aria-describedby="cfEmailError"
+                    />
+                    <span
+                      class="contact-faq-error"
+                      id="cfEmailError"
+                      role="alert"
+                    ></span>
+                  </div>
+
+                  <div class="contact-faq-field">
+                    <label for="cfSubject" class="contact-faq-label"
+                      >Subject</label
+                    >
+                    <input
+                      type="text"
+                      id="cfSubject"
+                      name="subject"
+                      class="contact-faq-input"
+                      placeholder="How can we help?"
+                      required
+                      aria-describedby="cfSubjectError"
+                    />
+                    <span
+                      class="contact-faq-error"
+                      id="cfSubjectError"
+                      role="alert"
+                    ></span>
+                  </div>
+
+                  <div class="contact-faq-field">
+                    <label for="cfMessage" class="contact-faq-label">
+                      Message
+                      <span class="contact-faq-char-count" id="cfMessageCount"
+                        >0 / 500</span
+                      >
+                    </label>
+                    <textarea
+                      id="cfMessage"
+                      name="message"
+                      class="contact-faq-textarea"
+                      rows="5"
+                      placeholder="Write your message..."
+                      maxlength="500"
+                      required
+                      aria-describedby="cfMessageError"
+                    ></textarea>
+                    <span
+                      class="contact-faq-error"
+                      id="cfMessageError"
+                      role="alert"
+                    ></span>
+                  </div>
+
+                  <button
+                    type="submit"
+                    class="contact-faq-submit"
+                    id="contactFaqSubmit"
+                  >
+                    <span class="contact-faq-submit-text">SEND MESSAGE</span>
+                    <span
+                      class="contact-faq-submit-loader"
+                      aria-hidden="true"
+                    ></span>
+                    <svg
+                      class="contact-faq-submit-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+
+                  <p
+                    class="contact-faq-form-status"
+                    id="cfFormStatus"
+                    role="status"
+                    aria-live="polite"
+                  ></p>
+                </form>
+              </div>
+            </div>
+
+            <!-- ===== RIGHT: FAQ ===== -->
+            <div
+              class="contact-faq-col contact-faq-faq-col contact-faq-reveal"
+              style="--reveal-delay: 0.3s"
+            >
+              <div class="contact-faq-card">
+                <h3 class="contact-faq-col-title">
+                  FREQUENTLY ASKED QUESTIONS
+                </h3>
+                <p class="contact-faq-col-desc">
+                  Find quick answers to the questions our customers ask most
+                  often.
+                </p>
+
+                <div
+                  class="contact-faq-accordion"
+                  id="contactFaqAccordion"
+                  role="tablist"
+                  aria-multiselectable="false"
+                >
+                  <!-- Items injected by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ===== FOOTER SECTION ===== -->
+      <footer
+        class="footer-section"
+        id="footerSection"
+        aria-label="Site footer"
+      >
+        <!-- Background decorative typography -->
+        <div class="footer-bg-text" aria-hidden="true">SINPAGE</div>
+        <div class="footer-bg-glow" aria-hidden="true"></div>
+
+        <div class="footer-container">
+          <!-- ===== TOP: Brand + Newsletter ===== -->
+          <div class="footer-top footer-reveal">
+            <div class="footer-brand-col">
+              <a href="#" class="footer-brand" aria-label="SINPAGE homepage">
+                SIN<span>PAGE</span>
+              </a>
+              <p class="footer-statement">
+                DEFINE YOUR STYLE. OWN YOUR FUTURE.
+              </p>
+              <p class="footer-brand-desc">
+                SINPAGE brings together innovation, quality, and modern design
+                to deliver a shopping experience that goes beyond expectations.
+              </p>
+            </div>
+
+            <div class="footer-newsletter-col">
+              <h3 class="footer-news-title">STAY AHEAD OF THE CURVE.</h3>
+              <p class="footer-news-desc">
+                Get exclusive access to new arrivals, special offers, and the
+                latest collections.
+              </p>
+
+              <form class="footer-news-form" id="footerNewsForm" novalidate>
+                <div class="footer-news-field">
+                  <label for="footerNewsEmail" class="sr-only"
+                    >Email address</label
+                  >
+                  <input
+                    type="email"
+                    id="footerNewsEmail"
+                    name="email"
+                    class="footer-news-input"
+                    placeholder="Enter your email address"
+                    autocomplete="email"
+                    required
+                    aria-describedby="footerNewsError footerNewsStatus"
+                  />
+                  <button
+                    type="submit"
+                    class="footer-news-btn"
+                    id="footerNewsBtn"
+                    aria-label="Subscribe to newsletter"
+                  >
+                    <span class="footer-news-btn-text">SUBSCRIBE</span>
+                    <svg
+                      class="footer-news-btn-arrow"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                    <span
+                      class="footer-news-btn-loader"
+                      aria-hidden="true"
+                    ></span>
+                  </button>
+                </div>
+                <span
+                  class="footer-news-error"
+                  id="footerNewsError"
+                  role="alert"
+                ></span>
+                <p
+                  class="footer-news-status"
+                  id="footerNewsStatus"
+                  role="status"
+                  aria-live="polite"
+                ></p>
+              </form>
+            </div>
+          </div>
+
+          <div class="footer-divider" aria-hidden="true"></div>
+
+          <!-- ===== MAIN NAVIGATION COLUMNS ===== -->
+          <div class="footer-nav footer-reveal" style="--reveal-delay: 0.1s">
+            <!-- Column 1 -->
+            <nav class="footer-col" aria-labelledby="footerColExplore">
+              <h4 class="footer-col-title" id="footerColExplore">EXPLORE</h4>
+              <ul class="footer-links">
+                <li><a href="#" class="footer-link">Home</a></li>
+                <li><a href="#shopSection" class="footer-link">Shop All</a></li>
+                <li>
+                  <a href="#productCarouselSection" class="footer-link"
+                    >New Arrivals</a
+                  >
+                </li>
+                <li>
+                  <a href="#shopSection" class="footer-link">Best Sellers</a>
+                </li>
+                <li>
+                  <a href="#productCarouselSection" class="footer-link"
+                    >Featured Collection</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <!-- Column 2 -->
+            <nav class="footer-col" aria-labelledby="footerColService">
+              <h4 class="footer-col-title" id="footerColService">
+                CUSTOMER SERVICE
+              </h4>
+              <ul class="footer-links">
+                <li>
+                  <a href="#contactFaqSection" class="footer-link"
+                    >Contact Us</a
+                  >
+                </li>
+                <li>
+                  <a href="#contactFaqSection" class="footer-link">FAQs</a>
+                </li>
+                <li>
+                  <a href="#" class="footer-link">Shipping Information</a>
+                </li>
+                <li>
+                  <a href="#" class="footer-link">Returns &amp; Refunds</a>
+                </li>
+                <li><a href="#" class="footer-link">Order Tracking</a></li>
+              </ul>
+            </nav>
+
+            <!-- Column 3 -->
+            <nav class="footer-col" aria-labelledby="footerColAbout">
+              <h4 class="footer-col-title" id="footerColAbout">
+                ABOUT SINPAGE
+              </h4>
+              <ul class="footer-links">
+                <li><a href="#" class="footer-link">About Us</a></li>
+                <li><a href="#" class="footer-link">Our Story</a></li>
+                <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                <li>
+                  <a href="#" class="footer-link">Terms &amp; Conditions</a>
+                </li>
+                <li><a href="#" class="footer-link">Cookie Policy</a></li>
+              </ul>
+            </nav>
+
+            <!-- Column 4 -->
+            <div
+              class="footer-col footer-col-contact"
+              aria-labelledby="footerColContact"
+            >
+              <h4 class="footer-col-title" id="footerColContact">
+                GET IN TOUCH
+              </h4>
+              <ul class="footer-contact-list">
+                <li>
+                  <span class="footer-contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                      ></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                  <a
+                    href="mailto:support@sinpage.com"
+                    class="footer-contact-link"
+                    >support@sinpage.com</a
+                  >
+                </li>
+                <li>
+                  <span class="footer-contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      ></path>
+                    </svg>
+                  </span>
+                  <a href="tel:+8801000000000" class="footer-contact-link"
+                    >+880 1XXXXXXXXX</a
+                  >
+                </li>
+                <li>
+                  <span class="footer-contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                      ></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <span class="footer-contact-text">Bangladesh</span>
+                </li>
+                <li>
+                  <span class="footer-contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </span>
+                  <span class="footer-contact-text"
+                    >Saturday – Thursday<br />10:00 AM – 8:00 PM</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-divider" aria-hidden="true"></div>
+
+          <!-- ===== SOCIAL + PAYMENT ===== -->
+          <div class="footer-mid footer-reveal" style="--reveal-delay: 0.2s">
+            <!-- Social Media -->
+            <div class="footer-social">
+              <h4 class="footer-mid-title">FOLLOW SINPAGE</h4>
+              <ul class="footer-social-list">
+                <li>
+                  <a
+                    href="#"
+                    class="footer-social-link"
+                    aria-label="Facebook"
+                    data-social="facebook"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                      ></path>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="footer-social-link"
+                    aria-label="Instagram"
+                    data-social="instagram"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="20"
+                        rx="5"
+                        ry="5"
+                      ></rect>
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      ></path>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="footer-social-link"
+                    aria-label="X (Twitter)"
+                    data-social="x"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                      />
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="footer-social-link"
+                    aria-label="YouTube"
+                    data-social="youtube"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"
+                      ></path>
+                      <polygon
+                        points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"
+                      ></polygon>
+                    </svg>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="#"
+                    class="footer-social-link"
+                    aria-label="LinkedIn"
+                    data-social="linkedin"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      ></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Payments + Trust -->
+            <div class="footer-payments">
+              <h4 class="footer-mid-title">SECURE &amp; FLEXIBLE PAYMENTS</h4>
+              <ul class="footer-payment-list">
+                <li class="footer-payment-badge">VISA</li>
+                <li class="footer-payment-badge">Mastercard</li>
+                <li class="footer-payment-badge">bKash</li>
+                <li class="footer-payment-badge">Nagad</li>
+                <li class="footer-payment-badge">Cash on Delivery</li>
+              </ul>
+
+              <ul class="footer-trust-list">
+                <li>
+                  <span class="footer-trust-dot" aria-hidden="true"></span>
+                  Secure Checkout
+                </li>
+                <li>
+                  <span class="footer-trust-dot" aria-hidden="true"></span>
+                  Customer Support
+                </li>
+                <li>
+                  <span class="footer-trust-dot" aria-hidden="true"></span>
+                  Quality Products
+                </li>
+                <li>
+                  <span class="footer-trust-dot" aria-hidden="true"></span>
+                  Reliable Delivery
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-divider" aria-hidden="true"></div>
+
+          <!-- ===== BOTTOM BAR ===== -->
+          <div class="footer-bottom footer-reveal" style="--reveal-delay: 0.3s">
+            <p class="footer-copy">© 2026 SINPAGE. ALL RIGHTS RESERVED.</p>
+            <p class="footer-tagline">DESIGNED FOR THOSE WHO STAND OUT.</p>
+            <div class="footer-legal">
+              <a href="#" class="footer-legal-link">Privacy Policy</a>
+              <span aria-hidden="true">·</span>
+              <a href="#" class="footer-legal-link">Terms of Service</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Back to Top -->
+        <button
+          class="footer-back-top"
+          id="footerBackTop"
+          type="button"
+          aria-label="Back to top"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </button>
+      </footer>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
